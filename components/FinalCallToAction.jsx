@@ -103,23 +103,23 @@ const FinalCallToAction = () => {
             />
 
             {/* Content container */}
-            <div className="relative z-10 max-w-[85%] mx-auto px-[120px] pt-[96px] pb-[120px]">
-                <div className="max-w-[1200px] mx-auto flex flex-col items-center">
+            <div className="relative z-10 w-[85%] mx-auto px-4 sm:px-6 md:px-12 lg:px-[120px] pt-12 sm:pt-16 md:pt-[96px] pb-14 sm:pb-16 md:pb-[120px]">
+                <div className="w-full mx-auto flex flex-col items-center">
                     {/* Final headline */}
-                    <h2 className="text-[42px] font-bold leading-[1.2] tracking-[-0.25px] text-[#E6E9EF] text-center max-w-[900px]">
+                    <h2 className="text-[28px] sm:text-[34px] md:text-[40px] lg:text-[42px] font-bold leading-[1.2] tracking-[-0.25px] text-[#E6E9EF] text-center max-w-[900px] px-2">
                         Become the person who keeps STM32 products dependable from day one to year five
                     </h2>
 
                     {/* Subline */}
-                    <p className="mt-4 text-[20px] font-medium leading-[1.65] text-[#B8C0CC] text-center max-w-[800px]">
+                    <p className="mt-4 text-[16px] sm:text-[18px] md:text-[20px] font-medium leading-[1.65] text-[#B8C0CC] text-center max-w-[800px] px-2">
                         Own drivers, build systems, real-time scheduling, startup, and OTA from one professional discipline.
                     </p>
 
                     {/* Primary CTA button */}
-                    <div className="mt-6 flex flex-col items-center gap-3">
+                    <div className="mt-6 flex flex-col items-center gap-3 w-full">
                         <Link
                             href="#enroll"
-                            className="px-10 py-3 bg-[#22C55E] text-[#0E1116] text-[18px] font-semibold rounded-[24px] no-underline flex items-center justify-center gap-2 min-w-[200px] min-h-[48px] transition-all duration-200 hover:brightness-[1.06] hover:shadow-[inset_0_0_0_1px_rgba(255,255,255,0.15)] focus:outline-none focus:ring-2 focus:ring-[#49A8FF] focus:ring-offset-2 focus:ring-offset-[#10141C]"
+                            className="px-8 sm:px-10 py-3 bg-[#22C55E] text-[#0E1116] text-[16px] sm:text-[18px] font-semibold rounded-[24px] no-underline flex items-center justify-center gap-2 w-full sm:w-auto sm:min-w-[220px] min-h-[48px] transition-all duration-200 hover:brightness-[1.06] hover:shadow-[inset_0_0_0_1px_rgba(255,255,255,0.15)] focus:outline-none focus:ring-2 focus:ring-[#49A8FF] focus:ring-offset-2 focus:ring-offset-[#10141C]"
                         >
                             Enroll now for 199 USD
                             <svg
@@ -141,18 +141,17 @@ const FinalCallToAction = () => {
                     </div>
 
                     {/* Reassurance micro line */}
-                    <p className="mt-3 text-[14px] font-medium text-[#B8C0CC] text-center">
+                    <p className="mt-3 text-[12px] sm:text-[14px] font-medium text-[#B8C0CC] text-center">
                         30 day refund. Lifetime access.
                     </p>
 
                     {/* Icon row - Eight Commands */}
-                    <div className="mt-7 w-full max-w-[700px]">
-                        <div className="flex items-center justify-center gap-8 flex-wrap">
+                    <div className="mt-7 w-full max-w-[760px] px-2">
+                        <div className="flex items-center justify-center gap-4 sm:gap-6 lg:gap-8 flex-wrap">
                             {commands.map((command, index) => (
                                 <div
                                     key={index}
-                                    className={`relative flex flex-col items-center group ${index === 3 ? 'hover:opacity-100' : ''
-                                        }`}
+                                    className={`relative flex flex-col items-center group ${index === 3 ? 'hover:opacity-100' : ''}`}
                                 >
                                     <div className="relative">
                                         {command.icon}

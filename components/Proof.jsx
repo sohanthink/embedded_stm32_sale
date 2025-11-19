@@ -28,18 +28,18 @@ const Proof = () => {
             />
 
             {/* Content container */}
-            <div className="relative z-10 max-w-[85%] mx-auto px-[120px] py-[96px]">
-                <div className="max-w-[1200px] mx-auto flex flex-col">
+            <div className="relative z-10 w-[85%] mx-auto px-4 sm:px-6 md:px-12 lg:px-[120px] py-10 sm:py-14 md:py-16 lg:py-[96px]">
+                <div className="w-full mx-auto flex flex-col">
                     {/* Heading */}
-                    <h2 className="text-[36px] font-bold leading-[1.2] tracking-[-0.25px] text-[#E6E9EF] text-center mb-2">
+                    <h2 className="text-[28px] sm:text-[32px] md:text-[36px] font-bold leading-[1.2] tracking-[-0.25px] text-[#E6E9EF] text-center mb-2">
                         Proof and credibility
                     </h2>
 
                     {/* Two column band */}
-                    <div className="mt-10 grid grid-cols-12 gap-6 items-start">
+                    <div className="mt-8 sm:mt-10 grid grid-cols-12 gap-4 sm:gap-6 items-start">
                         {/* Left column - Book credibility card */}
-                        <div className="col-span-5">
-                            <div className="bg-[#121620] rounded-xl p-8 shadow-[0_12px_32px_rgba(0,0,0,0.16)] border border-[#1D2330]/50 hover:border-[#1D2330]/80 transition-all duration-300">
+                        <div className="col-span-12 lg:col-span-5">
+                            <div className="bg-[#121620] rounded-xl p-5 sm:p-6 md:p-8 shadow-[0_12px_32px_rgba(0,0,0,0.16)] border border-[#1D2330]/50 hover:border-[#1D2330]/80 transition-all duration-300">
                                 {/* Top label with badge */}
                                 <div className="flex items-center gap-2 mb-6">
                                     <div className="px-3 py-1 bg-[#49A8FF]/10 border border-[#49A8FF]/20 rounded-full">
@@ -50,7 +50,7 @@ const Proof = () => {
                                 </div>
 
                                 {/* Book cover and content */}
-                                <div className="flex gap-6">
+                                <div className="flex flex-col sm:flex-row gap-4 sm:gap-6">
                                     {/* Book cover thumbnail */}
                                     <div className="relative shrink-0">
                                         <div
@@ -79,12 +79,12 @@ const Proof = () => {
                                     {/* Right side content */}
                                     <div className="flex-1 flex flex-col">
                                         {/* Card title */}
-                                        <h3 className="text-[18px] font-semibold text-[#E6E9EF] mb-4 leading-tight">
+                                        <h3 className="text-[17px] sm:text-[18px] font-semibold text-[#E6E9EF] mb-3 sm:mb-4 leading-tight">
                                             Bare Metal Programming with C Language
                                         </h3>
 
                                         {/* Ratings row */}
-                                        <div className="flex items-center gap-3 mb-3">
+                                        <div className="flex flex-wrap items-center gap-2 sm:gap-3 mb-3">
                                             {/* Star icons */}
                                             <div className="flex items-center gap-0.5">
                                                 {[1, 2, 3, 4, 5].map((star) => (
@@ -133,12 +133,12 @@ const Proof = () => {
                         </div>
 
                         {/* Right column - Metrics strip and testimonials */}
-                        <div className="col-span-7 flex flex-col gap-6">
+                        <div className="col-span-12 lg:col-span-7 flex flex-col gap-4 sm:gap-6">
                             {/* Block A - Metrics strip */}
-                            <div className="bg-[#121620] rounded-xl px-8 py-6 shadow-[0_8px_24px_rgba(0,0,0,0.12)] border border-[#1D2330]/50">
-                                <div className="flex items-center justify-between">
+                            <div className="bg-[#121620] rounded-xl px-4 sm:px-6 md:px-8 py-5 sm:py-6 shadow-[0_8px_24px_rgba(0,0,0,0.12)] border border-[#1D2330]/50">
+                                <div className="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4">
                                     {/* Metric 1 */}
-                                    <div className="flex items-center gap-4 flex-1">
+                                    <div className="flex items-center gap-3 sm:gap-4 flex-1">
                                         <div className="relative shrink-0 p-2 bg-[#0E1116]/50 rounded-lg border border-[#1D2330]/30">
                                             <svg
                                                 className="w-6 h-6 text-[#49A8FF]"
@@ -159,16 +159,16 @@ const Proof = () => {
                                             <span className="absolute -top-1 -right-1 h-2 w-2 rounded-full bg-[#49A8FF] ring-2 ring-[#121620]"></span>
                                         </div>
                                         <div className="flex flex-col">
-                                            <span className="text-[32px] font-bold text-[#E6E9EF] leading-none mb-1">120,000+</span>
-                                            <span className="text-[14px] text-[#B8C0CC]">engineers trained</span>
+                                            <span className="text-[26px] sm:text-[30px] md:text-[32px] font-bold text-[#E6E9EF] leading-none mb-1">120,000+</span>
+                                            <span className="text-[13px] sm:text-[14px] text-[#B8C0CC]">engineers trained</span>
                                         </div>
                                     </div>
 
                                     {/* Divider */}
-                                    <div className="w-px h-16 bg-[#1D2330]/60" />
+                                    <div className="hidden md:block w-px h-16 bg-[#1D2330]/60" />
 
                                     {/* Metric 2 */}
-                                    <div className="flex items-center gap-4 flex-1 px-4">
+                                    <div className="flex items-center gap-3 sm:gap-4 flex-1 md:px-4">
                                         <div className="relative shrink-0 p-2 bg-[#0E1116]/50 rounded-lg border border-[#1D2330]/30">
                                             <svg
                                                 className="w-6 h-6 text-[#49A8FF]"
@@ -184,16 +184,16 @@ const Proof = () => {
                                             <span className="absolute -top-1 -right-1 h-2 w-2 rounded-full bg-[#49A8FF] ring-2 ring-[#121620]"></span>
                                         </div>
                                         <div className="flex flex-col">
-                                            <span className="text-[32px] font-bold text-[#E6E9EF] leading-none mb-1">100+</span>
-                                            <span className="text-[14px] text-[#B8C0CC]">advanced embedded programs</span>
+                                            <span className="text-[26px] sm:text-[30px] md:text-[32px] font-bold text-[#E6E9EF] leading-none mb-1">100+</span>
+                                            <span className="text-[13px] sm:text-[14px] text-[#B8C0CC]">advanced embedded programs</span>
                                         </div>
                                     </div>
 
                                     {/* Divider */}
-                                    <div className="w-px h-16 bg-[#1D2330]/60" />
+                                    <div className="hidden md:block w-px h-16 bg-[#1D2330]/60" />
 
                                     {/* Metric 3 */}
-                                    <div className="flex items-center gap-4 flex-1">
+                                    <div className="flex items-center gap-3 sm:gap-4 flex-1">
                                         <div className="relative shrink-0 p-2 bg-[#0E1116]/50 rounded-lg border border-[#1D2330]/30">
                                             <svg
                                                 className="w-6 h-6 text-[#49A8FF]"
@@ -209,8 +209,8 @@ const Proof = () => {
                                             <span className="absolute -top-1 -right-1 h-2 w-2 rounded-full bg-[#49A8FF] ring-2 ring-[#121620]"></span>
                                         </div>
                                         <div className="flex flex-col">
-                                            <span className="text-[32px] font-bold text-[#E6E9EF] leading-none mb-1">30,000+</span>
-                                            <span className="text-[14px] text-[#B8C0CC] leading-tight">
+                                            <span className="text-[26px] sm:text-[30px] md:text-[32px] font-bold text-[#E6E9EF] leading-none mb-1">30,000+</span>
+                                            <span className="text-[13px] sm:text-[14px] text-[#B8C0CC] leading-tight">
                                                 enrollments across the nine building blocks as of Nov 2025
                                             </span>
                                         </div>
@@ -218,13 +218,13 @@ const Proof = () => {
                                 </div>
 
                                 {/* Micro caption */}
-                                <div className="mt-5 pt-4 border-t border-[#1D2330]/50 text-right text-[12px] font-medium text-[#B8C0CC]/80">
+                                <div className="mt-4 sm:mt-5 pt-4 border-t border-[#1D2330]/50 text-right text-[11px] sm:text-[12px] font-medium text-[#B8C0CC]/80">
                                     Metrics are platform neutral and aggregated
                                 </div>
                             </div>
 
                             {/* Block B - Testimonials row */}
-                            <div className="grid grid-cols-3 gap-4">
+                            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                                 {/* Testimonial 1 */}
                                 <div className="bg-[#121620] rounded-xl p-6 shadow-[0_8px_24px_rgba(0,0,0,0.12)] border border-[#1D2330]/50 hover:border-[#1D2330]/80 hover:shadow-[0_12px_32px_rgba(0,0,0,0.16)] transition-all duration-300">
                                     {/* Quote icon */}

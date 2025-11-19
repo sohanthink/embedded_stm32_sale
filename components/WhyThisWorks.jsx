@@ -9,31 +9,31 @@ const WhyThisWorks = () => {
 
             {/* Bottom fade into Section 9 */}
             <div
-                className="absolute bottom-0 left-0 right-0 h-[120px] pointer-events-none z-0"
+                className="absolute bottom-0 left-0 right-0 h-[80px] sm:h-[100px] md:h-[120px] pointer-events-none z-0"
                 style={{
                     background: 'linear-gradient(to bottom, transparent, #0E1116)',
                 }}
             />
 
             {/* Content container */}
-            <div className="relative z-10 max-w-[85%] mx-auto px-[120px] py-[96px]">
-                <div className="max-w-[1200px] mx-auto flex flex-col items-center">
+            <div className="relative z-10 w-[85%] mx-auto px-4 sm:px-6 md:px-12 lg:px-[120px] py-10 sm:py-14 md:py-16 lg:py-[96px]">
+                <div className="w-full mx-auto flex flex-col items-center">
                     {/* Heading */}
-                    <h2 className="text-[36px] font-bold leading-[1.2] tracking-[-0.25px] text-[#E6E9EF] text-center">
+                    <h2 className="text-[28px] sm:text-[32px] md:text-[36px] font-bold leading-[1.2] tracking-[-0.25px] text-[#E6E9EF] text-center">
                         Why this works when others do not
                     </h2>
 
                     {/* Lead line */}
-                    <p className="mt-4 text-[18px] font-medium leading-[1.65] text-[#B8C0CC] max-w-[900px] text-center">
+                    <p className="mt-4 text-[16px] sm:text-[17px] md:text-[18px] font-medium leading-[1.65] text-[#B8C0CC] max-w-full md:max-w-[900px] text-center">
                         First principles, real hardware, measurement, and a single discipline you can reuse on every product.
                     </p>
 
                     {/* Four value cards row */}
-                    <div className="mt-8 grid grid-cols-12 gap-6 w-full">
+                    <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 w-full">
                         {/* Card 1 - First principles */}
-                        <div className="col-span-3 relative">
+                        <div className="relative">
                             <div className="rounded-[16px]">
-                                <div className="bg-[#141924] rounded-xl p-6 shadow-[0_10px_28px_rgba(0,0,0,0.12)] border border-[#49A8FF]/70 min-h-[180px] max-h-[220px] flex flex-col">
+                                <div className="bg-[#141924] rounded-xl p-4 sm:p-5 lg:p-6 shadow-[0_10px_28px_rgba(0,0,0,0.12)] border border-[#49A8FF]/70 min-h-[200px] flex flex-col">
                                     {/* Icon and title inline */}
                                     <div className="flex items-start gap-2 mb-3">
                                         <div className="relative shrink-0">
@@ -61,7 +61,7 @@ const WhyThisWorks = () => {
                                     </div>
 
                                     {/* Body */}
-                                    <p className="text-[16px] font-medium leading-[1.6] text-[#B8C0CC] mt-2">
+                                    <p className="text-[15px] sm:text-[16px] font-medium leading-[1.6] text-[#B8C0CC] mt-2">
                                         No vendor training wheels. Documentation to decision, end to end.
                                     </p>
                                 </div>
@@ -69,8 +69,8 @@ const WhyThisWorks = () => {
                         </div>
 
                         {/* Card 2 - Real hardware */}
-                        <div className="col-span-3">
-                            <div className="bg-[#141924] rounded-xl p-6 shadow-[0_10px_28px_rgba(0,0,0,0.12)] border border-[#49A8FF]/70 min-h-[180px] max-h-[220px] flex flex-col">
+                        <div>
+                            <div className="bg-[#141924] rounded-xl p-4 sm:p-5 lg:p-6 shadow-[0_10px_28px_rgba(0,0,0,0.12)] border border-[#49A8FF]/70 min-h-[200px] flex flex-col">
                                 {/* Icon and title inline */}
                                 <div className="flex items-start gap-2 mb-3">
                                     <div className="relative shrink-0">
@@ -104,15 +104,15 @@ const WhyThisWorks = () => {
                                 </div>
 
                                 {/* Body */}
-                                <p className="text-[16px] font-medium leading-[1.6] text-[#B8C0CC] mt-2">
+                                <p className="text-[15px] sm:text-[16px] font-medium leading-[1.6] text-[#B8C0CC] mt-2">
                                     Everything runs on the bench so results hold up under pressure.
                                 </p>
                             </div>
                         </div>
 
                         {/* Card 3 - Measurement - with hover preview */}
-                        <div className="col-span-3">
-                            <div className="bg-[#141924] rounded-xl p-6 shadow-[0_10px_28px_rgba(0,0,0,0.12)] border border-[#49A8FF]/70 min-h-[180px] max-h-[220px] flex flex-col">
+                        <div>
+                            <div className="bg-[#141924] rounded-xl p-4 sm:p-5 lg:p-6 shadow-[0_10px_28px_rgba(0,0,0,0.12)] border border-[#49A8FF]/70 min-h-[200px] flex flex-col">
                                 {/* Icon and title inline */}
                                 <div className="flex items-start gap-2 mb-3">
                                     <div className="relative shrink-0">
@@ -152,15 +152,15 @@ const WhyThisWorks = () => {
                                 </div>
 
                                 {/* Body */}
-                                <p className="text-[16px] font-medium leading-[1.6] text-[#B8C0CC] mt-2">
+                                <p className="text-[15px] sm:text-[16px] font-medium leading-[1.6] text-[#B8C0CC] mt-2">
                                     Same build, same binary, timing you can show and defend.
                                 </p>
                             </div>
                         </div>
 
                         {/* Card 4 - One discipline */}
-                        <div className="col-span-3">
-                            <div className="bg-[#141924] rounded-xl p-6 shadow-[0_10px_28px_rgba(0,0,0,0.12)] border border-[#49A8FF]/70 min-h-[180px] max-h-[220px] flex flex-col">
+                        <div>
+                            <div className="bg-[#141924] rounded-xl p-4 sm:p-5 lg:p-6 shadow-[0_10px_28px_rgba(0,0,0,0.12)] border border-[#49A8FF]/70 min-h-[200px] flex flex-col">
                                 {/* Icon and title inline */}
                                 <div className="flex items-start gap-2 mb-3">
                                     <div className="relative shrink-0">
@@ -194,7 +194,7 @@ const WhyThisWorks = () => {
                                 </div>
 
                                 {/* Body */}
-                                <p className="text-[16px] font-medium leading-[1.6] text-[#B8C0CC] mt-2">
+                                <p className="text-[15px] sm:text-[16px] font-medium leading-[1.6] text-[#B8C0CC] mt-2">
                                     A standard you carry from prototype to fleet updates.
                                 </p>
                             </div>

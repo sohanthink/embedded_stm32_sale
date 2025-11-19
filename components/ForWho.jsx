@@ -28,19 +28,19 @@ const ForWho = () => {
             />
 
             {/* Content container */}
-            <div className="relative z-10 max-w-[85%] mx-auto px-[120px] py-[96px]">
-                <div className="max-w-[1200px] mx-auto flex flex-col items-center">
+            <div className="relative z-10 w-[85%] mx-auto px-4 sm:px-6 md:px-12 lg:px-[120px] py-10 sm:py-14 md:py-[96px]">
+                <div className="w-full mx-auto flex flex-col items-center">
                     {/* Heading */}
-                    <h2 className="text-[36px] font-bold leading-[1.2] tracking-[-0.25px] text-[#E6E9EF] text-center">
+                    <h2 className="text-[28px] sm:text-[32px] md:text-[36px] font-bold leading-[1.2] tracking-[-0.25px] text-[#E6E9EF] text-center">
                         Who this is for
                     </h2>
 
                     {/* Checklist card - centered 6-column block */}
                     <div className="mt-6 w-full">
                         <div className="grid grid-cols-12">
-                            <div className="col-span-6 col-start-4">
+                            <div className="col-span-12 lg:col-span-8 lg:col-start-3 xl:col-span-6 xl:col-start-4">
                                 {/* Card container */}
-                                <div className="bg-[#141924] rounded-xl p-8 shadow-[0_8px_24px_rgba(0,0,0,0.08)] border border-[#1D2330]/50 w-full">
+                                <div className="bg-[#141924] rounded-xl p-5 sm:p-6 md:p-8 shadow-[0_8px_24px_rgba(0,0,0,0.08)] border border-[#1D2330]/50 w-full">
                                     {/* Checklist items */}
                                     <div className="space-y-4">
                                         {/* Item 1 */}
@@ -61,7 +61,7 @@ const ForWho = () => {
                                                     />
                                                 </svg>
                                             </div>
-                                            <p className="text-[18px] font-medium leading-[1.65] text-[#E6E9EF]">
+                                            <p className="text-[16px] sm:text-[17px] md:text-[18px] font-medium leading-[1.65] text-[#E6E9EF]">
                                                 Working embedded or firmware engineers who want senior level control
                                             </p>
                                         </div>
@@ -86,7 +86,7 @@ const ForWho = () => {
                                                             />
                                                         </svg>
                                                     </div>
-                                                    <p className="text-[18px] font-medium leading-[1.65] text-[#E6E9EF]">
+                                                    <p className="text-[16px] sm:text-[17px] md:text-[18px] font-medium leading-[1.65] text-[#E6E9EF]">
                                                         Engineers with prior MCU experience who want a complete STM32 practice
                                                     </p>
                                                 </div>
@@ -111,7 +111,7 @@ const ForWho = () => {
                                                     />
                                                 </svg>
                                             </div>
-                                            <p className="text-[18px] font-medium leading-[1.65] text-[#E6E9EF]">
+                                            <p className="text-[16px] sm:text-[17px] md:text-[18px] font-medium leading-[1.65] text-[#E6E9EF]">
                                                 Team leads who need one standard path for reproducibility and updates
                                             </p>
                                         </div>
@@ -122,12 +122,12 @@ const ForWho = () => {
                     </div>
 
                     {/* "Not for beginners" note */}
-                    <p className="mt-6 text-[16px] font-medium text-[#B8C0CC] text-center">
+                    <p className="mt-5 sm:mt-6 text-[14px] sm:text-[15px] md:text-[16px] font-medium text-[#B8C0CC] text-center px-2">
                         Not for total beginners. This is a professional track.
                     </p>
 
                     {/* Micro callout row */}
-                    <div className="mt-4 flex items-center justify-center gap-2">
+                    <div className="mt-3 sm:mt-4 flex items-center justify-center gap-2 px-2 text-center sm:text-left">
                         <div className="relative">
                             <svg
                                 className="h-3 w-3 text-[#B8C0CC]"
@@ -145,7 +145,7 @@ const ForWho = () => {
                             </svg>
                             <span className="absolute -top-0.5 -right-0.5 h-1 w-1 rounded-full bg-[#49A8FF]" />
                         </div>
-                        <span className="text-[13px] font-medium text-[#B8C0CC]">
+                        <span className="text-[12px] sm:text-[13px] font-medium text-[#B8C0CC]">
                             Windows first with STM32 Nucleo and ST LINK, Linux and macOS notes included
                         </span>
                     </div>

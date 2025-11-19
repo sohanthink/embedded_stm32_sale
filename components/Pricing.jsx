@@ -23,24 +23,24 @@ const Pricing = () => {
             />
 
             {/* Content container */}
-            <div className="relative z-10 max-w-[85%] mx-auto px-[120px] py-[96px]">
-                <div className="max-w-[1200px] mx-auto flex flex-col items-center">
+            <div className="relative z-10 w-[85%] mx-auto px-4 sm:px-6 md:px-12 lg:px-[120px] py-10 sm:py-14 md:py-16 lg:py-[96px]">
+                <div className="w-full mx-auto flex flex-col items-center">
                     {/* Heading */}
-                    <h2 className="text-[36px] font-bold leading-[1.2] tracking-[-0.25px] text-[#E6E9EF] text-center">
+                    <h2 className="text-[28px] sm:text-[32px] md:text-[36px] font-bold leading-[1.2] tracking-[-0.25px] text-[#E6E9EF] text-center">
                         Pricing and guarantee
                     </h2>
 
                     {/* Lead line */}
-                    <p className="mt-4 text-[18px] font-medium leading-[1.65] text-[#B8C0CC] text-center">
+                    <p className="mt-4 text-[16px] sm:text-[17px] md:text-[18px] font-medium leading-[1.65] text-[#B8C0CC] text-center px-1">
                         You are not buying videos. You are installing a discipline.
                     </p>
 
                     {/* Value stack card */}
-                    <div className="mt-10 w-full bg-[#141924] rounded-xl p-8 shadow-[0_12px_32px_rgba(0,0,0,0.12)] border border-[#1D2330]/50">
-                        <div className="grid grid-cols-12 gap-6">
+                    <div className="mt-10 w-full bg-[#141924] rounded-xl p-5 sm:p-6 md:p-8 shadow-[0_12px_32px_rgba(0,0,0,0.12)] border border-[#1D2330]/50">
+                        <div className="grid grid-cols-12 gap-4 sm:gap-6">
                             {/* Left column - Inclusions */}
-                            <div className="col-span-7">
-                                <h3 className="text-[18px] font-semibold text-[#E6E9EF] mb-6">
+                            <div className="col-span-12 lg:col-span-7">
+                                <h3 className="text-[17px] sm:text-[18px] font-semibold text-[#E6E9EF] mb-4 sm:mb-6">
                                     Included in your enrollment
                                 </h3>
 
@@ -64,7 +64,7 @@ const Pricing = () => {
                                                 />
                                             </svg>
                                         </div>
-                                        <p className="text-[18px] font-medium leading-[1.6] text-[#B8C0CC]">
+                                        <p className="text-[16px] sm:text-[17px] md:text-[18px] font-medium leading-[1.6] text-[#B8C0CC]">
                                             The Eight Commands of Professional Embedded Control
                                         </p>
                                     </div>
@@ -88,7 +88,7 @@ const Pricing = () => {
                                                 />
                                             </svg>
                                         </div>
-                                        <p className="text-[18px] font-medium leading-[1.6] text-[#B8C0CC]">
+                                        <p className="text-[16px] sm:text-[17px] md:text-[18px] font-medium leading-[1.6] text-[#B8C0CC]">
                                             Nine Command Blocks with hardware first labs and measurement
                                         </p>
                                     </div>
@@ -112,7 +112,7 @@ const Pricing = () => {
                                                 />
                                             </svg>
                                         </div>
-                                        <p className="text-[18px] font-medium leading-[1.6] text-[#B8C0CC]">
+                                        <p className="text-[16px] sm:text-[17px] md:text-[18px] font-medium leading-[1.6] text-[#B8C0CC]">
                                             Fast start plan for visible wins this week
                                         </p>
                                     </div>
@@ -136,7 +136,7 @@ const Pricing = () => {
                                                 />
                                             </svg>
                                         </div>
-                                        <p className="text-[18px] font-medium leading-[1.6] text-[#B8C0CC] group-hover:text-[#D3DAE6] group-hover:underline transition-all">
+                                        <p className="text-[16px] sm:text-[17px] md:text-[18px] font-medium leading-[1.6] text-[#B8C0CC] group-hover:text-[#D3DAE6] group-hover:underline transition-all">
                                             GitHub portfolio guidance to ship 100 plus verified projects
                                         </p>
                                     </div>
@@ -160,25 +160,25 @@ const Pricing = () => {
                                                 />
                                             </svg>
                                         </div>
-                                        <p className="text-[18px] font-medium leading-[1.6] text-[#B8C0CC]">
+                                        <p className="text-[16px] sm:text-[17px] md:text-[18px] font-medium leading-[1.6] text-[#B8C0CC]">
                                             Lifetime access, updates, and a verifiable completion badge
                                         </p>
                                     </div>
                                 </div>
 
                                 {/* Micro caption */}
-                                <div className="mt-6 text-[13px] font-medium text-[#B8C0CC]">
+                                <div className="mt-4 sm:mt-6 text-[12px] sm:text-[13px] font-medium text-[#B8C0CC]">
                                     No subscriptions. One time enrollment.
                                 </div>
                             </div>
 
                             {/* Vertical divider */}
-                            <div className="col-span-1 flex justify-center">
+                            <div className="hidden lg:flex col-span-1 justify-center">
                                 <div className="w-px h-full bg-[#1D2330]/60" style={{ marginTop: '32px', marginBottom: '32px' }} />
                             </div>
 
                             {/* Right column - Price panel */}
-                            <div className="col-span-4 relative">
+                            <div className="col-span-12 lg:col-span-4 relative mt-6 lg:mt-0">
                                 {/* Data grid pattern watermark */}
                                 <div
                                     className="absolute inset-0 opacity-[0.05] pointer-events-none"
@@ -191,9 +191,9 @@ const Pricing = () => {
                                     }}
                                 />
 
-                                <div className="relative border border-[#1D2330] rounded-lg p-4 bg-[#0E1116]/30">
+                                <div className="relative border border-[#1D2330] rounded-lg p-4 sm:p-5 bg-[#0E1116]/30">
                                     {/* Top label */}
-                                    <div className="text-[14px] font-medium text-[#B8C0CC] mb-3">
+                                    <div className="text-[13px] sm:text-[14px] font-medium text-[#B8C0CC] mb-3">
                                         Launch price
                                     </div>
 
@@ -206,7 +206,7 @@ const Pricing = () => {
                                     </div>
 
                                     {/* Comparison line */}
-                                    <div className="text-[13px] text-[#B8C0CC] mb-4">
+                                    <div className="text-[12px] sm:text-[13px] text-[#B8C0CC] mb-4">
                                         Comparable professional training exceeds 1,350 USD
                                     </div>
 
@@ -235,7 +235,7 @@ const Pricing = () => {
                                                 </svg>
                                                 <span className="absolute -top-0.5 -right-0.5 h-1.5 w-1.5 rounded-full bg-[#49A8FF]"></span>
                                             </div>
-                                            <span className="text-[14px] text-[#B8C0CC]">
+                                            <span className="text-[13px] sm:text-[14px] text-[#B8C0CC]">
                                                 Windows first with STM32 Nucleo and ST LINK
                                             </span>
                                         </div>
@@ -260,7 +260,7 @@ const Pricing = () => {
                                                 </svg>
                                                 <span className="absolute -top-0.5 -right-0.5 h-1.5 w-1.5 rounded-full bg-[#49A8FF]"></span>
                                             </div>
-                                            <span className="text-[14px] text-[#B8C0CC]">
+                                            <span className="text-[13px] sm:text-[14px] text-[#B8C0CC]">
                                                 Linux and macOS notes included
                                             </span>
                                         </div>
@@ -285,7 +285,7 @@ const Pricing = () => {
                                                 </svg>
                                                 <span className="absolute -top-0.5 -right-0.5 h-1.5 w-1.5 rounded-full bg-[#49A8FF]"></span>
                                             </div>
-                                            <span className="text-[14px] text-[#B8C0CC]">
+                                            <span className="text-[13px] sm:text-[14px] text-[#B8C0CC]">
                                                 Hardware first labs
                                             </span>
                                         </div>
@@ -296,10 +296,10 @@ const Pricing = () => {
                     </div>
 
                     {/* Primary CTA button */}
-                    <div className="mt-6 flex flex-col items-center gap-2">
+                    <div className="mt-6 flex flex-col items-center gap-2 w-full">
                         <Link
                             href="#enroll"
-                            className="px-10 py-3 bg-[#22C55E] text-[#0E1116] text-[18px] font-semibold rounded-[24px] no-underline flex items-center justify-center gap-2 min-w-[200px] min-h-[48px] transition-all duration-200 hover:brightness-[1.06] hover:shadow-[inset_0_0_0_1px_rgba(255,255,255,0.15)] focus:outline-none focus:ring-2 focus:ring-[#49A8FF] focus:ring-offset-2 focus:ring-offset-[#121620]"
+                            className="px-8 sm:px-10 py-3 bg-[#22C55E] text-[#0E1116] text-[16px] sm:text-[18px] font-semibold rounded-[24px] no-underline flex items-center justify-center gap-2 w-full sm:w-auto sm:min-w-[200px] min-h-[48px] transition-all duration-200 hover:brightness-[1.06] hover:shadow-[inset_0_0_0_1px_rgba(255,255,255,0.15)] focus:outline-none focus:ring-2 focus:ring-[#49A8FF] focus:ring-offset-2 focus:ring-offset-[#121620]"
                         >
                             Enroll now for 199 USD
                             <svg
@@ -320,17 +320,17 @@ const Pricing = () => {
                         </Link>
 
                         {/* Subtext */}
-                        <p className="text-[14px] font-medium text-[#B8C0CC]">
+                        <p className="text-[12px] sm:text-[14px] font-medium text-[#B8C0CC]">
                             30 day refund. Lifetime access.
                         </p>
                     </div>
 
                     {/* Guarantee box */}
-                    <div className="mt-6 w-full bg-[#141924] rounded-xl p-6 shadow-[0_8px_24px_rgba(0,0,0,0.12)] border border-[#1D2330]/50">
-                        <div className="flex items-start justify-between gap-6">
+                    <div className="mt-6 w-full bg-[#141924] rounded-xl p-5 sm:p-6 shadow-[0_8px_24px_rgba(0,0,0,0.12)] border border-[#1D2330]/50">
+                        <div className="flex flex-col lg:flex-row items-start justify-between gap-4 sm:gap-6">
                             {/* Left side */}
                             <div className="flex-1">
-                                <h3 className="text-[18px] font-semibold text-[#E6E9EF] mb-4">
+                                <h3 className="text-[17px] sm:text-[18px] font-semibold text-[#E6E9EF] mb-3 sm:mb-4">
                                     30 day money back guarantee
                                 </h3>
 
@@ -350,7 +350,7 @@ const Pricing = () => {
                                                 />
                                             </svg>
                                         </div>
-                                        <p className="text-[16px] font-medium leading-[1.6] text-[#B8C0CC]">
+                                        <p className="text-[15px] sm:text-[16px] font-medium leading-[1.6] text-[#B8C0CC]">
                                             If the discipline is not a fit, request a refund within 30 days
                                         </p>
                                     </div>
@@ -370,7 +370,7 @@ const Pricing = () => {
                                                 />
                                             </svg>
                                         </div>
-                                        <p className="text-[16px] font-medium leading-[1.6] text-[#B8C0CC]">
+                                        <p className="text-[15px] sm:text-[16px] font-medium leading-[1.6] text-[#B8C0CC]">
                                             No hidden terms
                                         </p>
                                     </div>
@@ -390,7 +390,7 @@ const Pricing = () => {
                                                 />
                                             </svg>
                                         </div>
-                                        <p className="text-[16px] font-medium leading-[1.6] text-[#B8C0CC]">
+                                        <p className="text-[15px] sm:text-[16px] font-medium leading-[1.6] text-[#B8C0CC]">
                                             Keep any starter templates you created
                                         </p>
                                     </div>
@@ -398,7 +398,7 @@ const Pricing = () => {
                             </div>
 
                             {/* Right side - Badge */}
-                            <div className="flex flex-col items-center shrink-0">
+                            <div className="flex flex-col items-center shrink-0 w-full lg:w-auto">
                                 <div className="w-16 h-16 rounded-full border-2 border-[#203446] flex items-center justify-center bg-[#0E1116]/30 mb-2">
                                     <svg
                                         className="w-8 h-8 text-[#31D0AA]"

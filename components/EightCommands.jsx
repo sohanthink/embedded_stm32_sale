@@ -288,7 +288,7 @@ const EightCommands = () => {
         <section id='EightCommands' className="relative w-full bg-[#10141C] overflow-hidden">
             {/* Bottom fade into Section 5 */}
             <div
-                className="absolute bottom-0 left-0 right-0 h-[120px] pointer-events-none z-0"
+                className="absolute bottom-0 left-0 right-0 h-[80px] sm:h-[100px] md:h-[120px] pointer-events-none z-0"
                 style={{
                     background: 'linear-gradient(to bottom, transparent, #0E1116)',
                 }}
@@ -296,39 +296,39 @@ const EightCommands = () => {
             </div>
 
             {/* Content container */}
-            <div className="relative z-10 max-w-[85%] mx-auto px-[120px] py-[96px]">
-                <div className="max-w-[1200px] mx-auto flex flex-col items-center">
+            <div className="relative z-10 w-[85%] mx-auto px-4 sm:px-8 md:px-12 lg:px-[120px] py-12 sm:py-16 md:py-[96px]">
+                <div className="w-full mx-auto flex flex-col items-center">
                     {/* Heading */}
-                    <h2 className="text-[36px] font-bold leading-[1.2] tracking-[-0.25px] text-[#E6E9EF] text-center">
+                    <h2 className="text-[28px] sm:text-[32px] md:text-[36px] font-bold leading-[1.2] tracking-[-0.25px] text-[#E6E9EF] text-center">
                         The Eight Commands of Professional Embedded Control
                     </h2>
 
                     {/* Lead line */}
-                    <p className="mt-4 text-[18px] font-medium leading-[1.65] text-[#B8C0CC] max-w-[900px] text-center">
+                    <p className="mt-4 text-[16px] sm:text-[17px] md:text-[18px] font-medium leading-[1.65] text-[#B8C0CC] max-w-full md:max-w-[900px] text-center px-1">
                         Each Command installs a specific control in your practice. Together they remove fragility from
                         STM32 delivery.
                     </p>
 
                     {/* Cards grid */}
-                    <div className="mt-10 grid grid-cols-4 gap-6 w-full">
+                    <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6 w-full">
                         {commands.map((cmd, index) => {
                             const cardInner = (
                                 <div
                                     key={cmd.key}
-                                    className={`relative bg-[#141924] rounded-xl p-6 shadow-[0_8px_24px_rgba(0,0,0,0.08)] ${cmd.hovered ? 'border-[#49A8FF]/70 shadow-[0_10px_28px_rgba(0,0,0,0.12)]' : 'border-transparent'
-                                        } flex flex-col min-h-[240px]`}
+                                    className={`relative bg-[#141924] rounded-xl p-4 sm:p-5 md:p-6 shadow-[0_8px_24px_rgba(0,0,0,0.08)] ${cmd.hovered ? 'border-[#49A8FF]/70 shadow-[0_10px_28px_rgba(0,0,0,0.12)]' : 'border-transparent'
+                                        } flex flex-col min-h-[220px] sm:min-h-[240px]`}
                                 >
 
                                     {/* Top row: icon + title */}
                                     <div className="flex items-start gap-2 mb-3">
                                         {renderIcon(cmd.key, cmd.hovered)}
-                                        <h3 className="text-[22px] font-semibold leading-[1.35] text-[#E6E9EF]">
+                                        <h3 className="text-[18px] sm:text-[20px] md:text-[22px] font-semibold leading-[1.35] text-[#E6E9EF]">
                                             {cmd.title}
                                         </h3>
                                     </div>
 
                                     {/* Result line */}
-                                    <p className="text-[16px] font-medium leading-[1.6] text-[#B8C0CC] mb-4">
+                                    <p className="text-[14px] sm:text-[15px] md:text-[16px] font-medium leading-[1.6] text-[#B8C0CC] mb-4">
                                         {cmd.result}
                                     </p>
 
@@ -336,7 +336,7 @@ const EightCommands = () => {
                                     <div className="h-px bg-[#1D2330]/60 mb-3" />
 
                                     {/* Footer label */}
-                                    <div className="text-[13px] font-semibold text-[#B8C0CC]">Command Block</div>
+                                    <div className="text-[11px] sm:text-[12px] md:text-[13px] font-semibold text-[#B8C0CC]">Command Block</div>
                                 </div>
                             );
 

@@ -78,20 +78,20 @@ const Faq = () => {
             />
 
             {/* Content container */}
-            <div className="relative z-10 max-w-[85%] mx-auto px-[120px] py-[96px]">
-                <div className="max-w-[1200px] mx-auto flex flex-col items-center">
+            <div className="relative z-10 w-[85%] mx-auto px-4 sm:px-6 md:px-12 lg:px-[120px] py-10 sm:py-14 md:py-16 lg:py-[96px]">
+                <div className="w-full mx-auto flex flex-col items-center">
                     {/* Heading */}
-                    <h2 className="text-[36px] font-bold leading-[1.2] tracking-[-0.25px] text-[#E6E9EF] text-center">
+                    <h2 className="text-[28px] sm:text-[32px] md:text-[36px] font-bold leading-[1.2] tracking-[-0.25px] text-[#E6E9EF] text-center">
                         Frequently asked questions
                     </h2>
 
                     {/* Lead line */}
-                    <p className="mt-4 text-[18px] font-medium leading-[1.65] text-[#B8C0CC] text-center">
+                    <p className="mt-4 text-[16px] sm:text-[17px] md:text-[18px] font-medium leading-[1.65] text-[#B8C0CC] text-center px-1">
                         Clear answers to help you decide with confidence.
                     </p>
 
                     {/* Accordion container - 8 columns centered */}
-                    <div className="mt-10 w-full max-w-[800px]">
+                    <div className="mt-8 sm:mt-10 w-full max-w-[800px]">
                         {/* Accordion items */}
                         <div className="space-y-4">
                             {faqs.map((faq, index) => {
@@ -100,13 +100,13 @@ const Faq = () => {
                                 return (
                                     <div
                                         key={index}
-                                        className={`relative bg-[#141924] rounded-xl p-6 shadow-[0_8px_24px_rgba(0,0,0,0.12)] border border-[#1D2330]/50 transition-all duration-300 cursor-pointer ${isExpanded ? 'border-l-2 border-l-[#49A8FF] shadow-[0_12px_32px_rgba(0,0,0,0.16)]' : ''
+                                        className={`relative bg-[#141924] rounded-xl p-5 sm:p-6 shadow-[0_8px_24px_rgba(0,0,0,0.12)] border border-[#1D2330]/50 transition-all duration-300 cursor-pointer ${isExpanded ? 'border-l-2 border-l-[#49A8FF] shadow-[0_12px_32px_rgba(0,0,0,0.16)]' : ''
                                             } hover:bg-[rgba(73,168,255,0.06)] hover:border-[#1D2330]/80`}
                                         onClick={() => setExpandedIndex(isExpanded ? -1 : index)}
                                     >
                                         {/* Header row */}
                                         <div className="flex items-center justify-between">
-                                            <h3 className="text-[18px] font-semibold text-[#E6E9EF] pr-4 flex-1">
+                                            <h3 className="text-[16px] sm:text-[17px] md:text-[18px] font-semibold text-[#E6E9EF] pr-4 flex-1">
                                                 {faq.question}
                                             </h3>
                                             <div className="shrink-0 flex items-center justify-center w-8 h-8 rounded-full bg-[#0E1116]/50 transition-colors group-hover:bg-[#49A8FF]/10">
@@ -135,7 +135,7 @@ const Faq = () => {
 
                                         {/* Collapsed preview line */}
                                         {!isExpanded && faq.preview && (
-                                            <p className="mt-3 ml-6 text-[15px] text-[#B8C0CC] truncate">
+                                            <p className="mt-3 ml-0 sm:ml-6 text-[14px] sm:text-[15px] text-[#B8C0CC] truncate">
                                                 {faq.preview}
                                             </p>
                                         )}
@@ -144,7 +144,7 @@ const Faq = () => {
                                         {isExpanded && (
                                             <div className="mt-2">
                                                 {/* Answer paragraph */}
-                                                <p className="text-[18px] font-medium leading-[1.7] text-[#B8C0CC] mb-5">
+                                                <p className="text-[16px] sm:text-[17px] md:text-[18px] font-medium leading-[1.7] text-[#B8C0CC] mb-4 sm:mb-5">
                                                     {faq.answer}
                                                 </p>
 
@@ -170,7 +170,7 @@ const Faq = () => {
                                                                         />
                                                                     </svg>
                                                                 </div>
-                                                                <span className="text-[16px] font-medium leading-[1.7] text-[#B8C0CC]">
+                                                                <span className="text-[15px] sm:text-[16px] font-medium leading-[1.7] text-[#B8C0CC]">
                                                                     {bullet}
                                                                 </span>
                                                             </div>
@@ -180,7 +180,7 @@ const Faq = () => {
 
                                                 {/* Micro caption if present */}
                                                 {faq.caption && (
-                                                    <div className="pt-3 border-t border-[#1D2330]/50 text-[13px] font-medium text-[#B8C0CC]">
+                                                    <div className="pt-3 border-t border-[#1D2330]/50 text-[12px] sm:text-[13px] font-medium text-[#B8C0CC]">
                                                         {faq.caption}
                                                     </div>
                                                 )}
